@@ -1,5 +1,36 @@
 # Changelog
 
+## [2.0.0](https://github.com/diplodoc-platform/yfmlint/compare/v1.11.2...v2.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* **lint:** Lint plugins now receive the native Markdown-it 15 parser.
+
+### Features
+
+* **lint:** preserve CLI include attribution and directive diagnostics ([5aee8da](https://github.com/diplodoc-platform/yfmlint/commit/5aee8dae332540d1cbd61d8836019fd9cf0942c8))
+* **lint:** run YFM linting on Markdown-it 15 ([54156de](https://github.com/diplodoc-platform/yfmlint/commit/54156de5c4cfbc7e82b3415f752ba53db735a52f))
+* **lint:** use upstream markdownlint in YFMLint ([536a57c](https://github.com/diplodoc-platform/yfmlint/commit/536a57cd1097ab49ae6819084cdd21aa49b79758))
+
+
+### Bug Fixes
+
+* **deps:** use stable ranges for linter fixtures ([03308d9](https://github.com/diplodoc-platform/yfmlint/commit/03308d971cefe83da1dfe24a41dcd911a7cf11b1))
+* isolate metadata exposed by token getters ([3413611](https://github.com/diplodoc-platform/yfmlint/commit/341361144b3087e18fd1ad13af5b01e01585a52e))
+* **lint:** ignore configuration crossing the front matter boundary ([a4fb339](https://github.com/diplodoc-platform/yfmlint/commit/a4fb3398cca14c1e5e7db159344167d79932d849))
+* **lint:** isolate front matter from body directives ([fef0cae](https://github.com/diplodoc-platform/yfmlint/commit/fef0cae74c42b46eb573a180bf222da73690b323))
+* **lint:** preserve front matter offsets and metadata getters ([a611841](https://github.com/diplodoc-platform/yfmlint/commit/a611841151b4f22669f8e358248eba7bb56b1180))
+* **lint:** preserve MD025 behavior after Markdown preambles ([80ff36d](https://github.com/diplodoc-platform/yfmlint/commit/80ff36d6b55769a870a816ed78b406e934cc5f8b))
+* **lint:** preserve retained tokens and original front matter titles ([eba9ed5](https://github.com/diplodoc-platform/yfmlint/commit/eba9ed536cbcc655316fa03af4ddb503c609d0be))
+* **lint:** reduce adapter overhead and declare runtime requirements ([849dc54](https://github.com/diplodoc-platform/yfmlint/commit/849dc54cb728f7966434ea4d9987f16ac85afdc7))
+* **lint:** remove non-null assertions from include tests ([3838148](https://github.com/diplodoc-platform/yfmlint/commit/383814850568a09e4ceefa526587775503cb6df3))
+
+
+### Performance Improvements
+
+* **lint:** skip redundant work on metadata and plain documents ([aca97d0](https://github.com/diplodoc-platform/yfmlint/commit/aca97d087eb134d96552db68b264f11e7dd152ab))
+
 ## [1.11.2](https://github.com/diplodoc-platform/yfmlint/compare/v1.11.1...v1.11.2) (2026-10-30)
 
 

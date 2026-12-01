@@ -1,6 +1,6 @@
 {
   "name": "@diplodoc/yfmlint",
-  "version": "1.11.2",
+  "version": "2.0.0",
   "description": "YFM (Yandex Flavored Markdown) syntax linter with custom rules for Diplodoc platform",
   "keywords": [
     "docs",
